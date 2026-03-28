@@ -6,6 +6,7 @@ Projet Spring Boot administré via des scripts Bash.
 
 ## Structure du projet
 
+<img width="857" height="743" alt="structure" src="https://github.com/user-attachments/assets/542a9270-4d20-493c-8944-4585a45cdf69" />
 
 ---
 
@@ -25,20 +26,32 @@ Projet Spring Boot administré via des scripts Bash.
 
 ## Screenshots
 
-### 1. Démarrage de l'application – run.sh
-![run](screens/run.png)
+### 1. Démarrage de l'application + logs de démarrage – run.sh + logs.sh
 
-### 2. Logs de démarrage Spring Boot – logs.sh
-![logs](screens/logs.png)
+<img width="755" height="405" alt="commande-bash" src="https://github.com/user-attachments/assets/f87a5f25-d693-4db2-a896-c8c51ce5bc35" />
 
-### 3. Healthcheck – statut UP
-![healthcheck](screens/healthcheck.png)
+<img width="843" height="335" alt="8085" src="https://github.com/user-attachments/assets/601d351d-5226-448f-9def-4a539f630ceb" />
+
+---
+
+### 2. Healthcheck – statut UP
+
+<img width="510" height="148" alt="healthcheck sh" src="https://github.com/user-attachments/assets/92d9faf5-7b14-4b71-a236-81940be1ab49" />
+
+<img width="610" height="227" alt="actuator-health" src="https://github.com/user-attachments/assets/48a5ec9c-badb-453a-b06a-42416defbeae" />
+
+---
 
 ### 4. Arrêt de l'application – stop.sh
-![stop](screens/stop.png)
+
+<img width="477" height="90" alt="stop sh" src="https://github.com/user-attachments/assets/7c328a4f-098c-49ca-bbf9-bfac269d4cd2" />
+
+---
 
 ### 5. Archive des logs – archive-logs.sh
-![archive](screens/archive.png)
+
+<img width="490" height="122" alt="test-archive-logs" src="https://github.com/user-attachments/assets/79c4dc37-faf4-407b-9b52-b1800578122c" />
+
 
 ---
 
